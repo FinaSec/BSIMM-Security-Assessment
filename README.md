@@ -1,8 +1,8 @@
-# BSIMM Security Assessment
+# Software Security Maturity Assessment | BSIMM
 
 **Author: Francisca Tupkeyi**
 
-A software security assessment project using the Building Security In Maturity Model (BSIMM) to identify gaps and recommend improvements across a software security initiative.
+I used the Building Security In Maturity Model (BSIMM) to map a scenario-based software security program, identify gaps across four domains, and recommend improvements to governance, secure development, and deployment practices.
 
 [View the full assessment (PDF)](reports/BSIMM-Security-Assessment.pdf)
 
